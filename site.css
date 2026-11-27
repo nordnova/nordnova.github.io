@@ -317,3 +317,11 @@ details .outcome{margin-top:12px;font-weight:700;color:var(--ink)}
   .work > .case:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);grid-template-rows:auto 1fr}
   .work > .case:last-child:nth-child(odd) > .case-logo,.work > .case:last-child:nth-child(odd) > .case-media{grid-row:1/3;height:auto;min-height:100%;border-bottom:0;border-inline-end:1px solid var(--line)}
 }
+
+/* linked logos */
+.logo-row a,.past a{display:block;flex:none;border-radius:6px}
+.who-id a{display:flex;flex:none}
+.v-logo a,.case-logo a{display:inline-flex}
+.logo-row a:focus-visible,.past a:focus-visible,.who-id a:focus-visible,.v-logo a:focus-visible,.case-logo a:focus-visible{outline:2px solid var(--coral);outline-offset:4px}
+.case-logo a:hover img,.v-logo a:hover img{transform:scale(1.04)}
+.case-logo img,.v-logo img{transition:transform .2s}

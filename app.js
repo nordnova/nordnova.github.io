@@ -1,7 +1,14 @@
 // Scroll reveal + logo marquee. No dependencies.
 (function () {
   var row = document.querySelector('.logo-row');
-  if (row) row.innerHTML += row.innerHTML; // duplicate once so the -50% loop is seamless
+  if (row) {
+    var n = row.children.length;
+    row.innerHTML += row.innerHTML; // duplicate once so the -50% loop is seamless
+    for (var k = n; k < row.children.length; k++) {
+      row.children[k].setAttribute('aria-hidden', 'true');
+      row.children[k].setAttribute('tabindex', '-1');
+    }
+  }
 
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
